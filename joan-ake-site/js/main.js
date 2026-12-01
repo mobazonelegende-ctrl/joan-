@@ -10,7 +10,7 @@ const CONFIG = {
   socials: {
     youtube:   '#',                   // ← lien de ta chaîne YouTube
     instagram: '#',                   // ← lien de ton Instagram
-    tiktok:    'https://www.tiktok.com/@joanake',
+    tiktok:    'https://vt.tiktok.com/ZSs5cfARv/',
     linkedin:  '#'                    // ← lien de ton LinkedIn
   }
 };

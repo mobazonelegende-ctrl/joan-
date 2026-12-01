@@ -1,7 +1,7 @@
 # Site JOAN AKE — mode d'emploi
 
 ## 1. Avant de publier (2 minutes)
-Le formulaire WhatsApp est configuré pour le +225 07 79 94 03 13. Le +225 01 52 47 89 34 est réservé aux appels. Le profil TikTok est `@joanake`.
+Le formulaire WhatsApp est configuré pour le +225 07 79 94 03 13. Le +225 01 52 47 89 34 est réservé aux appels. Le lien TikTok affiché sur le site ouvre la vidéo fournie : https://vt.tiktok.com/ZSs5cfARv/ (profil `@joanloic`).
 
 ## 2. Photos et vidéos
 Le site n'utilise que 2 photos : `assets/photos/hero-portrait.jpg` (portrait principal) et `assets/photos/terrain-tournage.jpg` (photo prise au milieu du terrain, où l'on filme).
